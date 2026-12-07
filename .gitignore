@@ -1,0 +1,7 @@
+node_modules/
+test-results/
+_site/
+.lighthouseci/
+__pycache__/
+.DS_Store
+*.log

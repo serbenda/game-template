@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8UJo/7N97tK8d3tBAToTRdpm6ivUox/mXpw8ynRL0l4='; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="build" content="914aeadb32">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#7ec8f0">
+  <meta name="description" content="Un juego web hecho con la plantilla game-template.">
+  <title>Mi juego</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png?v=5ac51205ba">
+  <link rel="stylesheet" href="style.css?v=dbb1c14057">
+</head>
+<body data-state="title">
+  <canvas id="game" aria-label="Juego"></canvas>
+
+  <div id="hud-buttons">
+    <button id="btn-pause" type="button" aria-label="Pausa">⏸</button>
+    <button id="btn-sound" type="button" aria-label="Sonido">🔊</button>
+    <button id="btn-lang" type="button" data-i18n="language">English</button>
+  </div>
+
+  <div id="touch-controls" aria-hidden="true">
+    <div id="stick"><div class="knob"></div></div>
+    <button id="btn-jump" type="button" aria-label="Saltar">⤒</button>
+  </div>
+
+  <script type="importmap">{
+  "imports": {
+    "./js/engine/assets.js": "./js/engine/assets.js?v=41315bc624",
+    "./js/engine/audio.js": "./js/engine/audio.js?v=190a3f69db",
+    "./js/engine/i18n.js": "./js/engine/i18n.js?v=29da83da00",
+    "./js/engine/input.js": "./js/engine/input.js?v=2506130658",
+    "./js/engine/physics.js": "./js/engine/physics.js?v=03749df16d",
+    "./js/engine/update.js": "./js/engine/update.js?v=c66b2c44b5",
+    "./js/game/game.js": "./js/game/game.js?v=8c21b6cbd8",
+    "./js/game/level.js": "./js/game/level.js?v=44479b082c",
+    "./js/main.js": "./js/main.js?v=21f02f7a87",
+    "./js/render/draw.js": "./js/render/draw.js?v=cc50ec5e05"
+  }
+}</script>
+  <script type="module" src="./js/main.js?v=21f02f7a87"></script>
+</body>
+</html>
