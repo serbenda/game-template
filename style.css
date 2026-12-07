@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #1f2430;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+#game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+
+button {
+  font: 600 16px system-ui, -apple-system, "Segoe UI", sans-serif;
+  border: 0;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #1f2430;
+  cursor: pointer;
+}
+button:focus-visible { outline: 3px solid #3b5bdb; outline-offset: 2px; }
+
+#hud-buttons {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  display: flex;
+  gap: 8px;
+}
+#hud-buttons button { min-width: 44px; height: 44px; padding: 0 12px; }
+body:not([data-state="playing"]):not([data-state="paused"]) #btn-pause { display: none; }
+
+/* Touch controls only where the main pointer is a finger. */
+#touch-controls { display: none; }
+@media (pointer: coarse) {
+  #touch-controls { display: block; }
+}
+body:not([data-state="playing"]) #touch-controls { visibility: hidden; }
+
+#stick {
+  position: fixed;
+  left: 90px;
+  bottom: 90px;
+  width: 120px;
+  height: 120px;
+  margin: -60px 0 0 -60px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.5);
+  pointer-events: none;
+  opacity: 0.35;
+}
+#stick.active { opacity: 0.9; bottom: auto; }
+#stick .knob {
+  position: absolute;
+  left: 35px;
+  top: 35px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+}
+#btn-jump {
+  position: fixed;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: max(24px, env(safe-area-inset-bottom));
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  font-size: 38px;
+  touch-action: none;
+}
+#btn-jump.pressed { transform: scale(0.92); background: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

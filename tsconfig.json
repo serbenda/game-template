@@ -1,0 +1,20 @@
+{
+  // Type-checks the plain JavaScript (with its JSDoc comments) without compiling anything:
+  // catches typos, unknown names and wrong arguments before they reach a phone.
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "target": "es2022",
+    "module": "es2022",
+    "moduleResolution": "bundler",
+    "lib": ["es2022", "dom", "dom.iterable"],
+    "types": [],
+    "strict": false,
+    "noImplicitAny": false,
+    "noUnusedLocals": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true
+  },
+  "include": ["js/**/*.js"]
+}

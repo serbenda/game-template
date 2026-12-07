@@ -1,0 +1,14 @@
+name: Idea o mejora
+description: Algo nuevo para el juego
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: La idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Para qué

@@ -1,0 +1,3 @@
+# Who may author commits in this repository: one "Name <email>" per line.
+# tools/check_commits.sh refuses any other author, committer or co-author line.
+Sergio Santiago Bendaña Quesada <serbenda@gmail.com>
