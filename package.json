@@ -21,7 +21,7 @@
     "initialKB": 3000
   },
   "devDependencies": {
-    "playwright": "1.63.0",
+    "playwright": "1.65.2",
     "typescript": "6.0.3"
   }
 }
